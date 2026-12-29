@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Volt Acres</title>
+<meta name="theme-color" content="#10201a">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-512.png" type="image/png">
+<link rel="apple-touch-icon" href="./icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="stage">
+  <canvas id="view" aria-label="The farm in 3D"></canvas>
+  <div id="cams"></div><div id="plots" hidden></div><div id="floats" aria-hidden="true"></div>
+  <div id="hud"></div>
+  <div id="room" hidden></div>
+  <div id="panel" hidden></div>
+</div>
+<div id="toasts" role="status"></div>
+<div id="load"><img src="./word.png" alt="Volt Acres"><p>Growing the farm…</p></div>
+<div id="login" hidden><img src="./word.png" alt="Volt Acres"><p id="loginMsg">Open Volt Acres from the family launcher to sign in.</p><form id="devLogin" hidden><input id="devName" type="text" maxlength="24" placeholder="Your name" aria-label="Your name"><button class="b lime">Sign in</button></form></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

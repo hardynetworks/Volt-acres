@@ -1,0 +1,13 @@
+{
+  "name": "Volt Acres",
+  "short_name": "Volt Acres",
+  "description": "A modern 3D farm you share with up to 5 friends. Crops grow in real time, even while you're away.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#10201a",
+  "theme_color": "#10201a",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "scope": "./"
+}
