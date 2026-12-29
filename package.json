@@ -1,0 +1,25 @@
+{
+  "name": "volt-acres",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Volt Acres: a co-op 3D farm for family play. Real-time crops, seasons and weather, up to 6 farmers, voice and cameras, launcher sign-in",
+  "workspaces": [
+    "packages/rules",
+    "packages/server",
+    "packages/launcher-mock",
+    "packages/client"
+  ],
+  "scripts": {
+    "build": "npm run build -w @volt/rules && npm run build -w @volt/server && npm run build -w @volt/launcher-mock && npm run build -w @volt/client",
+    "test": "npm test -w @volt/rules && npm test -w @volt/server",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "dev": "concurrently -n launcher,server,client -c blue,green,magenta \"npm run dev -w @volt/launcher-mock\" \"npm run dev -w @volt/server\" \"npm run dev -w @volt/client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
